@@ -1,5 +1,16 @@
 # Mood-Based AI Chatbot
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1D4ED8,70:7C3AED,100:DB2777&height=190&section=header&text=Mood-Based+AI+Chatbot&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" alt="Mood-Based AI Chatbot banner" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/aditya25bcy10173-a11y/GenAI"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/GenAI?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/aditya25bcy10173-a11y/GenAI/fork"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/GenAI?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/aditya25bcy10173-a11y/GenAI/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/GenAI?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+</p>
+
+
 A Python chatbot prototype with three selectable response styles—Angry, Funny, and Sad—and two ways to interact: a Streamlit chat interface and a terminal CLI. The application uses LangChain message abstractions and supports Mistral or OpenAI chat models through environment-based API configuration.
 
 <p align="center">
